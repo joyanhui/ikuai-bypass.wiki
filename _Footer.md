@@ -1,1 +1,1 @@
-https://github.com/joyanhui/ikuai-bypass
+[joyanhui/ikuai-bypass](https://github.com/joyanhui/ikuai-bypass)  
