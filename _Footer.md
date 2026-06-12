@@ -1,1 +1,1 @@
-[joyanhui/ikuai-bypass](https://github.com/joyanhui/ikuai-bypass)  
+wiki页面 停止更新维护 请访问 [https://joyanhui.github.io/ikuai-bypass/](https://joyanhui.github.io/ikuai-bypass/)  
