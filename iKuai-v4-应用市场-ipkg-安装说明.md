@@ -1,7 +1,1 @@
-
-
-1 打开 https://github.com/joyanhui/ikuai-bypass/releases  选择一个版本 下载对应的 ipkg 包
-
-2 参考 https://github.com/joyanhui/ikuai-bypass/pull/118 完成剩余配置
-
-注意 目前 仅支持 x86_64 架构的爱快路由器，其他架构看有无需求待定。
+wiki页面 停止更新维护 请访问 [https://joyanhui.github.io/ikuai-bypass/](https://joyanhui.github.io/ikuai-bypass/)  
